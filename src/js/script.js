@@ -35,3 +35,30 @@ const primerosTresUsuarios = usuarios.slice(0, 3);
 
 console.log(usuarioMayorEdad); // Muestra el primer usuario mayor de edad
 console.log(primerosTresUsuarios); // Muestra los tres primeros usuarios
+
+// =============================================================================================
+console.log("====================================================================");
+// =============================================================================================
+
+// Ejercicio 3
+
+// Primer método
+let texto = " Hola, MUNDO!! ";
+
+let resultado = texto
+    .trim()
+    .toLowerCase()
+    .replace(",", "")
+    .replace("!!", "");
+
+console.log(resultado);
+
+// Segundo método
+let texto2 = " Hola, MUNDO!! ";
+
+let resultado2 = texto2
+    .trim()
+    .toLowerCase()
+    .replace(/[,!]/g, "");
+
+console.log(resultado2);
