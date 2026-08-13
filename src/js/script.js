@@ -169,3 +169,20 @@ const notas = [3, 5, 4, 8, 6];
 const mayor = notas.find(nota => nota >= 6);
 
 console.log(mayor); // 8
+
+// =============================================================================================
+console.log("====================================================================");
+// =============================================================================================
+
+// Ejercicio 8
+function esSegura(clave) {
+    const tieneHash = clave.includes("#");
+    const caracteres = clave.split("");
+    const tieneNumero = caracteres.some(caracter => !isNaN(parseInt(caracter))
+    );
+
+    return tieneHash && tieneNumero;
+}
+
+console.log(esSegura("casa#4")); // true
+console.log(esSegura("casa"));   // false
