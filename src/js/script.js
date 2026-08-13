@@ -198,3 +198,24 @@ let fechaFormateada = fecha.replace(/-/g, "/").slice(8) + "/" + fecha.slice(5, 7
 
 console.log(anio); // 2025
 console.log(fechaFormateada); // 24/07/2025
+
+// =============================================================================================
+console.log("====================================================================");
+// =============================================================================================
+
+// Ejercicio 10
+let texto1 = "15 unidades";
+let texto3 = "3.50 kg";
+
+let numero1 = parseInt(texto1);
+let numero2 = parseFloat(texto3);
+let resultado3 = numero1 + numero2;
+
+console.log(resultado3.toString()); // "18.5"
+
+/* 
+Uso parseInt en el primer texto porque quiero obtener un número entero (15) y descartar
+cualquier parte no numérica.
+Uso parseFloat en el segundo texto porque quiero obtener un número decimal (3.50) y
+permitir que se conserven los decimales en caso de que existan.
+*/
