@@ -186,3 +186,15 @@ function esSegura(clave) {
 
 console.log(esSegura("casa#4")); // true
 console.log(esSegura("casa"));   // false
+
+// =============================================================================================
+console.log("====================================================================");
+// =============================================================================================
+
+// Ejercicio 9
+let fecha = "2025-07-24";
+let anio = fecha.slice(0, 4);
+let fechaFormateada = fecha.replace(/-/g, "/").slice(8) + "/" + fecha.slice(5, 7) + "/" + anio;
+
+console.log(anio); // 2025
+console.log(fechaFormateada); // 24/07/2025
