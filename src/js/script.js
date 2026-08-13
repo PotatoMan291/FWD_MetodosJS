@@ -97,3 +97,52 @@ console.log(parseFloat("12.5px"));    // 12.5
 
 console.log(parseInt("FF", 16));      // 255
 console.log(parseFloat("FF"));        // NaN
+
+// =============================================================================================
+console.log("====================================================================");
+// =============================================================================================
+
+// Ejercicio 5
+
+/* Codigo inicial
+function construirFactura(productos) {
+    let factura = "FACTURA\n";
+    factura += "--------------------\n";
+
+    productos.forEach(producto => {
+        factura += producto + "\n";
+    });
+
+    factura += "--------------------\n";
+
+    return factura;
+}
+
+const productos = ["Arroz", "Leche", "Pan"];
+
+console.log(construirFactura(productos));
+ */
+
+// Codigo refactorizado
+function construirFactura(productosTexto) {
+    // Convertir el texto en un arreglo
+    const productos = productosTexto.split(",");
+
+    // Crear una línea de 40 guiones
+    const separador = "-".repeat(40);
+
+    let factura = "FACTURA\n";
+    factura += separador + "\n";
+
+    productos.forEach(producto => {
+        factura += producto.trim() + "\n";
+    });
+
+    factura += separador;
+
+    return factura;
+}
+
+const productos = "Arroz, Leche, Pan, Café, Azúcar";
+
+console.log(construirFactura(productos));
