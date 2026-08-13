@@ -146,3 +146,16 @@ function construirFactura(productosTexto) {
 const productos = "Arroz, Leche, Pan, Café, Azúcar";
 
 console.log(construirFactura(productos));
+
+// =============================================================================================
+console.log("====================================================================");
+// =============================================================================================
+
+// Ejercicio 6
+function contarPalabras(frases) {
+    const fraseLimpia = frases.trim();
+    const palabras = fraseLimpia.split(/\s+/);
+    return palabras.length;
+}
+
+console.log(contarPalabras(" el sol brilla hoy ")); // 4
