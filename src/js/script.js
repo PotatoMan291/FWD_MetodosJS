@@ -62,3 +62,38 @@ let resultado2 = texto2
     .replace(/[,!]/g, "");
 
 console.log(resultado2);
+
+// =============================================================================================
+console.log("====================================================================");
+// =============================================================================================
+
+// Ejercicio 4
+console.log(parseInt("42"));          // 42
+console.log(parseFloat("42"));        // 42
+
+console.log(parseInt("25.75"));       // 25
+console.log(parseFloat("25.75"));     // 25.75
+
+console.log(parseInt("   80   "));    // 80
+console.log(parseFloat("   80   "));  // 80
+
+console.log(parseInt("123abc"));      // 123
+console.log(parseFloat("123abc"));    // 123
+
+console.log(parseInt("abc123"));      // NaN
+console.log(parseFloat("abc123"));    // NaN
+
+console.log(parseInt("-15.8"));       // -15
+console.log(parseFloat("-15.8"));     // -15.8
+
+console.log(parseInt("3.14159"));     // 3
+console.log(parseFloat("3.14159"));   // 3.14159
+
+console.log(parseInt(""));            // NaN
+console.log(parseFloat(""));          // NaN
+
+console.log(parseInt("12.5px"));      // 12
+console.log(parseFloat("12.5px"));    // 12.5
+
+console.log(parseInt("FF", 16));      // 255
+console.log(parseFloat("FF"));        // NaN
